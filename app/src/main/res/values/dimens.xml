@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="heart_size">40dp</dimen>
+    <dimen name="default_margin">8dp</dimen>
+    <dimen name="lane_offset">142dp</dimen>
+    <dimen name="cat_step">14dp</dimen>
+    <dimen name="bomb_step">50dp</dimen>
+    <dimen name="bomb_cat_size">72dp</dimen>
+    <dimen name="space">30dp</dimen>
+</resources>
