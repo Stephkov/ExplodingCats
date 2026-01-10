@@ -1,4 +1,13 @@
 <resources>
     <string name="app_name">hw1</string>
+    <string name="menu">Menu</string>
+    <string name="slow">Start Button Mode (Slow)</string>
+    <string name="fast">Start Button Mode (Fast)</string>
+    <string name="sensor">Start Sensor Mode</string>
+    <string name="top_ten">Top Ten</string>
+    <string name="please_enter_your_name">enter your name</string>
+    <string name="game_over">Game Over</string>
+    <string name="save_score">Save Score</string>
+    <string name="return_to_menu">Return to Menu</string>
 
 </resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/menu"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/purple"
+
+    >
+
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/padding"
+        android:layout_centerInParent="true"
+
+        >
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/main_LBL_menu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/default_margin"
+            android:textSize="@dimen/title_size"
+            android:textStyle="bold"
+
+            android:text="@string/menu" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/menu_BTN_button_slow"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_height"
+            android:textSize="@dimen/text_size"
+            android:layout_margin="@dimen/default_margin"
+            app:backgroundTint="@color/indigo"
+            android:text="@string/slow"
+
+            />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/menu_BTN_button_fast"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_height"
+            android:textSize="@dimen/text_size"
+            app:backgroundTint="@color/indigo"
+            android:layout_margin="@dimen/default_margin"
+
+            android:text="@string/fast"/>
+
+        <com.google.android.material.button.MaterialButton
+
+            android:id="@+id/menu_BTN_sensor"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_height"
+            android:textSize="@dimen/text_size"
+            android:layout_margin="@dimen/default_margin"
+            app:backgroundTint="@color/indigo"
+            android:text="@string/sensor"/>
+
+        <com.google.android.material.button.MaterialButton
+
+            android:id="@+id/menu_BTN_topTen"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/btn_height"
+            android:textSize="@dimen/text_size"
+            android:layout_margin="@dimen/default_margin"
+            app:backgroundTint="@color/indigo"
+            android:text="@string/top_ten"/>
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+</RelativeLayout>

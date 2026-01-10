@@ -2,21 +2,27 @@ package com.example.hw1.logic
 
 import com.example.hw1.utilities.Constants
 
-class BombMovement {
-    private val numLanes: Int = 3
-    private val steps = 5
-
-
+class ObstacleMovement {
+    private val numLanes: Int = 5
+    private val steps = 7
     val active: BooleanArray = BooleanArray(numLanes) { false }
     private var activeCount = 0
-    val bomb: IntArray = IntArray(numLanes) { -1 }
+    val obstacle: IntArray = IntArray(numLanes) { -1 }
+
+    val obstacleType: Array<ObstacleType> = Array(numLanes) { ObstacleType.NONE }
+    enum class ObstacleType {
+        BOMB,
+        FISH,
+        NONE
+    }
 
 
     fun fall() {
+
         for (lane in 0 until numLanes) {
             if (active[lane]) {
-                    bomb[lane]++
-                if (bomb[lane] > steps) {
+                obstacle[lane]++
+                if (obstacle[lane] > steps) {
                     deactivateLane(lane)
 
                 }
@@ -24,7 +30,9 @@ class BombMovement {
                 if (activeCount < Constants.GameLogic.MAX_ACTIVE_LANES) {
                     if ((0..100).random() < 12) {
                         active[lane] = true
-                        bomb[lane] = 0
+                        obstacle[lane] = 0
+                        obstacleType[lane] =
+                            if ((0..100).random() < 90) ObstacleType.BOMB else ObstacleType.FISH
                         activeCount++
                     }
                 }
@@ -36,7 +44,8 @@ class BombMovement {
     fun deactivateLane(lane: Int) {
         if (lane in 0 until numLanes && active[lane]) {
             active[lane] = false
-            bomb[lane] = -1
+            obstacle[lane] = -1
+            obstacleType[lane]= ObstacleType.NONE
             activeCount--
         }
     }

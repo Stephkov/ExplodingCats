@@ -1,8 +1,8 @@
 package com.example.hw1.logic
 
 class CatMovement {
-    private val numLanes: Int = 3
-    private var startLane: Int = 1
+    private val numLanes: Int = 5
+    private var startLane: Int = 2
     var currentLane: Int = startLane
         private set
 

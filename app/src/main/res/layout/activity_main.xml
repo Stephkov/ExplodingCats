@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/purple"
-    tools:context=".MainActivity">
+    tools:context="MainActivity">
 
 
     <androidx.appcompat.widget.LinearLayoutCompat
@@ -41,39 +41,57 @@
     </androidx.appcompat.widget.LinearLayoutCompat>
 
 
-    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
-        android:id="@+id/main_FAB_right"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/main_BTN_right"
+        android:layout_width="@dimen/btn_size"
+        android:layout_height="@dimen/btn_size"
         android:layout_alignParentEnd="true"
         android:layout_alignParentBottom="true"
         android:layout_margin="@dimen/default_margin"
-        android:clickable="true"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:padding="0dp"
+        app:cornerRadius="@dimen/icon_size"
         app:icon="@drawable/outline_arrow_right_alt_24"
-        app:iconGravity="end" />
+        app:iconGravity="textStart"
+        app:iconPadding="0dp"
+        app:iconSize="@dimen/icon_size"
+        app:strokeWidth="0dp"
+        app:backgroundTint="@color/indigo"
+        />
 
 
-    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
-        android:id="@+id/main_FAB_left"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/main_BTN_left"
+        android:layout_width="@dimen/btn_size"
+        android:layout_height="@dimen/btn_size"
         android:layout_alignParentStart="true"
         android:layout_alignParentBottom="true"
         android:layout_margin="@dimen/default_margin"
-        android:clickable="true"
+        android:insetLeft="0dp"
+        android:insetTop="0dp"
+        android:insetRight="0dp"
+        android:insetBottom="0dp"
+        android:padding="0dp"
+        app:cornerRadius="@dimen/icon_size"
         app:icon="@drawable/outline_arrow_left_alt_24"
-        app:iconGravity="start"
-
+        app:iconGravity="textStart"
+        app:iconPadding="0dp"
+        app:iconSize="@dimen/icon_size"
+        app:strokeWidth="0dp"
+        app:backgroundTint="@color/indigo"
         />
+
 
     <androidx.appcompat.widget.LinearLayoutCompat
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_above="@id/main_FAB_left"
+        android:layout_above="@id/main_BTN_left"
         android:layout_below="@id/main_LAY_hearts"
         android:layout_centerHorizontal="true"
         android:layout_marginTop="@dimen/default_margin"
-
         android:gravity="center_horizontal"
         android:orientation="vertical">
 
@@ -82,31 +100,49 @@
             android:layout_height="0dp"
             android:layout_margin="@dimen/default_margin"
             android:layout_weight="1"
-            android:gravity="center">
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle0_l"
+                android:id="@+id/obstacle0_0"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle0_c"
+                android:id="@+id/obstacle0_1"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle0_r"
+                android:id="@+id/obstacle0_2"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle0_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle0_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
 
         </androidx.appcompat.widget.LinearLayoutCompat>
 
@@ -115,29 +151,150 @@
             android:layout_height="0dp"
             android:layout_marginTop="@dimen/bomb_step"
             android:layout_weight="1"
-            android:gravity="center">
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle1_l"
+                android:id="@+id/obstacle1_0"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle1_c"
+                android:id="@+id/obstacle1_1"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle1_r"
+                android:id="@+id/obstacle1_2"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle1_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle1_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/bomb_step"
+            android:layout_weight="1"
+            android:gravity="center"
+
+            android:paddingHorizontal="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle2_0"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle2_1"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle2_2"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle2_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle2_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/bomb_step"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle3_0"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle3_1"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle3_2"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle3_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle3_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
@@ -149,31 +306,49 @@
             android:layout_height="0dp"
             android:layout_marginTop="@dimen/bomb_step"
             android:layout_weight="1"
-            android:gravity="center">
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle2_l"
+                android:id="@+id/obstacle4_0"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle2_c"
+                android:id="@+id/obstacle4_1"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="30dp"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle2_r"
+                android:id="@+id/obstacle4_2"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle4_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle4_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
 
         </androidx.appcompat.widget.LinearLayoutCompat>
 
@@ -182,29 +357,97 @@
             android:layout_height="0dp"
             android:layout_marginTop="@dimen/bomb_step"
             android:layout_weight="1"
-            android:gravity="center">
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle3_l"
+                android:id="@+id/obstacle5_0"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle3_c"
+                android:id="@+id/obstacle5_1"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle3_r"
+                android:id="@+id/obstacle5_2"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle5_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle5_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+
+
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/bomb_step"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle6_0"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle6_1"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle6_2"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle6_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="8dp"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/bomby" />
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/obstacle6_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="8dp"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/bomby" />
 
@@ -213,64 +456,55 @@
         <androidx.appcompat.widget.LinearLayoutCompat
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_marginTop="@dimen/bomb_step"
+
             android:layout_weight="1"
-            android:gravity="center">
+
+            android:gravity="center"
+            android:paddingHorizontal="@dimen/default_margin">
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle4_l"
+                android:id="@+id/cat_0"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
-                android:scaleType="fitCenter"
-                app:srcCompat="@drawable/bomby" />
+                android:padding="@dimen/default_margin"
 
-            <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle4_c"
-                android:layout_width="@dimen/bomb_cat_size"
-                android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
-                android:scaleType="fitCenter"
-                app:srcCompat="@drawable/bomby" />
-
-            <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/obstacle4_r"
-                android:layout_width="@dimen/bomb_cat_size"
-                android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
-                android:scaleType="fitCenter"
-                app:srcCompat="@drawable/bomby" />
-
-        </androidx.appcompat.widget.LinearLayoutCompat>
-
-        <androidx.appcompat.widget.LinearLayoutCompat
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_marginTop="@dimen/bomb_step"
-            android:layout_weight="1"
-            android:gravity="center">
-
-            <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/cat_l"
-                android:layout_width="@dimen/bomb_cat_size"
-                android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/cat" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/cat_c"
+                android:id="@+id/cat_1"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
+
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/cat" />
 
             <androidx.appcompat.widget.AppCompatImageView
-                android:id="@+id/cat_r"
+                android:id="@+id/cat_2"
                 android:layout_width="@dimen/bomb_cat_size"
                 android:layout_height="@dimen/bomb_cat_size"
-                android:layout_marginHorizontal="@dimen/space"
+                android:padding="@dimen/default_margin"
+
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/cat" />
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/cat_3"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+                android:scaleType="fitCenter"
+                app:srcCompat="@drawable/cat" />
+
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/cat_4"
+                android:layout_width="@dimen/bomb_cat_size"
+                android:layout_height="@dimen/bomb_cat_size"
+                android:padding="@dimen/default_margin"
+
                 android:scaleType="fitCenter"
                 app:srcCompat="@drawable/cat" />
 
